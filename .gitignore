@@ -1,2 +1,8 @@
 # data/laws_de.csv
 data/court_considerations.csv
+.env
+courts_bm25/
+law_bm25/
+logs/
+laws_index/
+output/
